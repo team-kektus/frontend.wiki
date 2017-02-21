@@ -4,7 +4,7 @@
 
 1.10. Rakenduse koodirepositooriumi üles seadmine (tähtajaline, 1. etapp) 
 
-3.5. Rakenduse ülesseadmine testkeskkonda (tähtajaline, 2. etapp) - [Kektus](kektus.me)
+3.5. Rakenduse ülesseadmine testkeskkonda (tähtajaline, 2. etapp) - [Kektus](www.kektus.me)
 
 2.10. Prototüüp (tähtajaline, 1. etapp) - [Prototüüp](http://kodu.ut.ee/~qristjan/protot%C3%BC%C3%BCp/)
 
