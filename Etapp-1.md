@@ -4,11 +4,13 @@
 
 1.10. Rakenduse koodirepositooriumi üles seadmine (tähtajaline, 1. etapp) 
 
-2.10. Prototüüp (tähtajaline, 1. etapp) - *link*
+2.10. Prototüüp (tähtajaline, 1. etapp) - [Prototüüp](http://kodu.ut.ee/~qristjan/protot%C3%BC%C3%BCp/)
 
 3.6. Projektiplaan (tähtajaline, 1. etapp) - [Projektiplaan](https://courses.cs.ut.ee/2017/vl/spring/Main/Projekt1)
 
 
 Ülikooli autentimise kohapealt ei ole põhjalikku informatsiooni saadud, niiet projektiplaan võib selle tõttu muutuda.
+
+
 
 
