@@ -1,1 +1,1 @@
-asd
+Testkeskkond oli meil juba eelmiseks etappiks olemas (vt. [Etapp 1](https://github.com/team-kektus/frontend/wiki/Etapp-1))
