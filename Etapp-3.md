@@ -1,5 +1,9 @@
-1.4 Javascriptiga lehe muutmine - Kasutame AngularJSi
+1.4 Javascriptiga lehe muutmine - Kasutame AngularJSi 
+
 1.5 Leheosade hilisem laadimine - 
-1.8 Log-in järel näidatakse soovitud lehte - Pärast sisselogimist viiakse n-ö main lehele
-2.3 Autentimine (Facebook/Google...) - Warden põhiline süsteem
-2.5 Veebilehel sisu esitamine kaardil - Kontakti lehel on Google Mapsi iframe
+
+1.8 Log-in järel näidatakse soovitud lehte - Pärast sisselogimist viiakse n-ö main lehele 
+
+2.3 Autentimine (Facebook/Google...) - Warden põhiline süsteem 
+
+2.5 Veebilehel sisu esitamine kaardil - Kontakti lehel on Google Mapsi iframe 
