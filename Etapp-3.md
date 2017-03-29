@@ -6,4 +6,8 @@
 
 2.3 Autentimine - Warden põhiline süsteem 
 
+2.4 AJAX - Kõik päringud on asünkroonsed kasutades JS Promise API't.
+
 2.5 Veebilehel sisu esitamine kaardil - Kontakti lehel on Google Mapsi iframe 
+
+2.7 XML-põhiste keelte kooskasutus - Kasutame angulariga loodud direktiive, mis on põhimõtteliselt xml tagid.
