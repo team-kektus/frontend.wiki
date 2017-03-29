@@ -1,8 +1,8 @@
+1.3 Agregeeritud andmete esitamine - Tegelikult oli see juba 1. Etapp tehtud...
+
 1.4 Javascriptiga lehe muutmine - Kasutame AngularJSi 
 
 1.5 Leheosade hilisem laadimine - Kõik päringud API poole on JS Promise objektid.
-
-1.8 Log-in järel näidatakse soovitud lehte - Pärast sisselogimist viiakse n-ö main lehele 
 
 2.3 Autentimine - Warden põhiline süsteem 
 
