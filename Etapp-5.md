@@ -1,1 +1,1 @@
-asd
+1. Interaktiivne ehk rakendusesisene abiinfo
