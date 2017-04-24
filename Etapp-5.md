@@ -4,3 +4,4 @@
 
 2.8 Mitmekeelne kasutajaliides
 
+1.7 AJAX bookmarks
