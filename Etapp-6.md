@@ -8,6 +8,9 @@ JMeter'i poolt lihtsalt kektus.me lehele requestide tegemine.
 
 ![](https://cdn.discordapp.com/attachments/310827301359058954/310846729534832640/unknown.png)
 
+JMeter'iga 20 kasutaja sisse logimine, kasutaja sätetesse navigeerimine, nime muutmine ja välja logimine.
+
+![](https://images.discordapp.net/.eJwdyFEOgyAMANC7cAAKIgy8DUGCZtoSWrOPZXef8X2-r7rGoRa1iXReANadC41Vs9DIrepG1I6a-8660AlZJJftrCgMzpo4vZyxzifjY_LzUzH4YG7WziFNcOEb6YO6Y1O_PwTdIsk.5qnO8udU0SOTgYOpuWjQx_83XWg?width=1202&height=677)
 YSlow hinne rakenduses
 
 ![](https://cdn.discordapp.com/attachments/310827301359058954/310859648863436810/unknown.png)
