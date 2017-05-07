@@ -1,6 +1,8 @@
 Päringute arvu ja mahu piiramine
-Automaattestid 
-Jõudlustestid 
+
+Automaattestid
+
+Jõudlustestid
 
 ![](https://cdn.discordapp.com/attachments/310827301359058954/310846729534832640/unknown.png)
 
