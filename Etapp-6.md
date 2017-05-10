@@ -17,7 +17,7 @@ YSlow hinne rakenduses
 
 Google PageSpeed hinne rakenduses
 
-![](https://cdn.discordapp.com/attachments/310827301359058954/310860053353594880/unknown.png)
+![](https://images.discordapp.net/.eJwFwUsOgyAQANC7sAcGdPh4jR6AEKRoog6B6arp3fveV3zGJTZxMPe5ab2fs9DY1WQauVXViNpVcz-nKnTrzJzLcdeHp7arXRCCMxY8eBcC6sUYj9GgdwAYFhdBv8qo9ZkHcXoPupMF4yWgNJAgSgxydao_Tfz-QO8qPQ.vO_FMG2NFyIG7gN7q9oPOPKw8rg?width=1342&height=646)
 
 Google PageSpeed hinne welcome lehel
 
