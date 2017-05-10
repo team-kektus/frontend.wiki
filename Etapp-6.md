@@ -23,9 +23,9 @@ Google PageSpeed hinne welcome lehel
 
 ![](https://cdn.discordapp.com/attachments/310827301359058954/310863337556541440/unknown.png)
 
-Päringute arv (hetkel) on küll rakenduses suur, kuid saadavad failid on väikesed ja nende laadimine on väga kiire.
+Päringute arv on madal.
 
-![](https://cdn.discordapp.com/attachments/310827301359058954/310861078261137419/unknown.png)
+![](https://images.discordapp.net/.eJwFwVsOhCAMAMC7cADKy4LehiBBo1JCa_Zjs3ffma965602dYgM3gD2kwvNXbPQzK3qRtTumsfJutADWSSX46ldGFxwfjEJrTPRRExpAW9tRPQ2-eAShtUgvP3q9Ol69KZ-fwZxItw.dWemig1DVTdAEftp29e1xdM7l7I?width=1359&height=646)
 
 Welcome lehel on päringute arv madal (kasutame Webpack 2)
 
