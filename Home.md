@@ -11,3 +11,5 @@ Welcome to the frontend wiki!
 [Etapp 5](https://github.com/team-kektus/frontend/wiki/Etapp-5)
 
 [Etapp 6](https://github.com/team-kektus/frontend/wiki/Etapp-6)
+
+[Etapp 7](https://github.com/team-kektus/frontend/wiki/Etapp-7)
